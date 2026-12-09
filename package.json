@@ -15,7 +15,7 @@
     "url": "git@github.com:poli-portela/login-react-project.git"
   },
   "devDependencies": {
-    "@babel/cli": "^7.24.7",
+    "@babel/cli": "^8.1.5",
     "@babel/core": "^7.9.0",
     "@babel/preset-env": "^7.9.5",
     "@babel/preset-react": "^7.9.4",
